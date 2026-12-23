@@ -1,4 +1,3 @@
-
 # E-Commerce Checkout Regression
 
 End-to-end regression testing suite for [SauceDemo](https://www.saucedemo.com/) using Playwright and JavaScript. Tests run on Chromium with HTML reporting.
@@ -16,7 +15,10 @@ JavaScript, Playwright Test, Node.js, Chromium.
 ## Run Locally
 
 ```bash
-
+npm ci
+npx playwright install chromium
+npx playwright test
+```
 
 Run tests with the browser visible:
 
